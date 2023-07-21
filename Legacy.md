@@ -1,4 +1,4 @@
-## :warning: The following methods correspond to the old API from version `1.0.0`, which has **been deprecated**, in favour of the new unified API. :warning:
+## The following methods correspond to the old API from version `1.0.0`, which has **been deprecated**, in favour of the new unified API.
 
 ### API Usage
 Call the injected interface in any page or viewmodel to gain access to the APIs.
